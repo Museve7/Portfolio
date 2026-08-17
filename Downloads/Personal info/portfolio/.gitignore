@@ -1,0 +1,81 @@
+# --- Ignore parent directories ---
+../*
+../../*
+../../../*
+
+# --- System & OS files ---
+Application Data/
+Cookies/
+Documents/
+Local Settings/
+NetHood/
+PrintHood/
+Recent/
+SendTo/
+Start Menu/
+Templates/
+Thumbs.db
+desktop.ini
+
+# --- IDE & editor configs ---
+.vscode/
+.vscode-shared/
+.idea/
+*.swp
+
+# --- Python / Conda / Jupyter ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb_checkpoints/
+.anaconda/
+.conda/
+.condarc
+.continuum/
+.idlerc/
+.ipython/
+.jupyter/
+.keras/
+.matplotlib/
+
+# --- Node / npm ---
+node_modules/
+*.log
+
+# --- Archives & installers ---
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+*.exe
+*.msi
+*.apk
+
+# --- Media files ---
+*.mp4
+*.webm
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# --- Documents (keep portfolio clean) ---
+*.pdf
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.pptx
+*.ppt
+
+# --- VPN / cache / misc ---
+.TurboVPN/
+.cache/
+.camscanner/
+.thumbnails/
+.xdm-app-data/
+
