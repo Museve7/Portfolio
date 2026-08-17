@@ -64,7 +64,6 @@ node_modules/
 *.gif
 
 # --- Documents (keep portfolio clean) ---
-*.pdf
 *.docx
 *.doc
 *.xlsx
